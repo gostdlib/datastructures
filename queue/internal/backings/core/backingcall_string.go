@@ -15,14 +15,14 @@ func _() {
 	_ = x[CallBboltPriority-4]
 }
 
-const _backingCall_name = "UnknownNewBTreeFIFONewBTreePriorityNewBboltFIFONewBboltPriority"
+const _BackingCall_name = "UnknownNewBTreeFIFONewBTreePriorityNewBboltFIFONewBboltPriority"
 
-var _backingCall_index = [...]uint8{0, 7, 19, 35, 47, 63}
+var _BackingCall_index = [...]uint8{0, 7, 19, 35, 47, 63}
 
 func (i BackingCall) String() string {
 	idx := int(i) - 0
-	if idx >= len(_backingCall_index)-1 {
+	if idx >= len(_BackingCall_index)-1 {
 		return "BackingCall(" + strconv.FormatInt(int64(i), 10) + ")"
 	}
-	return _backingCall_name[_backingCall_index[idx]:_backingCall_index[idx+1]]
+	return _BackingCall_name[_BackingCall_index[idx]:_BackingCall_index[idx+1]]
 }

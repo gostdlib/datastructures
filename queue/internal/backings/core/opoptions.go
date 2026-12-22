@@ -4,7 +4,7 @@ package core
 // option type can reject use with an operation it does not support. It mirrors BackingOpts.Call,
 // which does the same job for the backing constructors.
 //
-//go:generate go tool github.com/johnsiilver/stringer -type=OpCall -linecomment
+//go:generate go tool github.com/gostdlib/base/values/generators/stringer -type=OpCall -linecomment
 type OpCall uint8
 
 const (

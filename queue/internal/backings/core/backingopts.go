@@ -14,7 +14,7 @@ type BackingOption func(BackingOpts) (BackingOpts, error)
 // BackingCall identifies which backing constructor a BackingOption is being applied to,
 // so a single shared option type can reject use with a constructor it does not support.
 //
-//go:generate go tool github.com/johnsiilver/stringer -type=BackingCall -linecomment
+//go:generate go tool github.com/gostdlib/base/values/generators/stringer -type=BackingCall -linecomment
 type BackingCall uint8
 
 const (
