@@ -20,14 +20,14 @@ func _() {
 	_ = x[CallClear-9]
 }
 
-const _opCall_name = "UnknownPushPopPeekExistsDelNotEmptyNotFullCloseClear"
+const _OpCall_name = "UnknownPushPopPeekExistsDelNotEmptyNotFullCloseClear"
 
-var _opCall_index = [...]uint8{0, 7, 11, 14, 18, 24, 27, 35, 42, 47, 52}
+var _OpCall_index = [...]uint8{0, 7, 11, 14, 18, 24, 27, 35, 42, 47, 52}
 
 func (i OpCall) String() string {
 	idx := int(i) - 0
-	if idx >= len(_opCall_index)-1 {
+	if idx >= len(_OpCall_index)-1 {
 		return "OpCall(" + strconv.FormatInt(int64(i), 10) + ")"
 	}
-	return _opCall_name[_opCall_index[idx]:_opCall_index[idx+1]]
+	return _OpCall_name[_OpCall_index[idx]:_OpCall_index[idx+1]]
 }
